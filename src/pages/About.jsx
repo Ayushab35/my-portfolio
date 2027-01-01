@@ -1,10 +1,10 @@
+import { Text } from '@chakra-ui/react'
 import React from 'react'
-import AppScreen from '../components/AppScreen'
 
 function About() {
   return (
     <>
-        <AppScreen />
+      <Text>Hello</Text>
     </>
   )
 }

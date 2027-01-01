@@ -9,7 +9,7 @@ function Header() {
       align="center"
       justify="space-between"
       p={{ base: "0.3rem", md: "3rem" }}
-      //   bg={useColorModeValue(colors.light.background, colors.dark.background)}
+        // bg={useColorModeValue(colors.light.background, colors.dark.background)}
     >
       <VStack
         spacing={4}
